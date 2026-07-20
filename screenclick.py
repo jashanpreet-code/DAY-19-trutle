@@ -3,7 +3,7 @@ import random
 
 col = ['red','yellow','blue','green','white','black','orange','pink']
 
-def fnc(x,y):
+def fnc():
     asd = random.randint(0,7)
     wd.bgcolor(col[asd])
 

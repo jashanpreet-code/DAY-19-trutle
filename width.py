@@ -1,5 +1,6 @@
 import turtle
 
+
 wd = turtle.Screen()
 skk = turtle.Turtle()
 
